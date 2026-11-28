@@ -47,12 +47,12 @@
 <h2 align="center">🎯 daily coding challenge</h2>
 <p align="center">
 <!-- CHALLENGE:START -->
-🤖 Mission uploaded: _Solve "Valid Palindrome" [Easy] - Strings on LeetCode_
+🤖 Mission uploaded: _Solve "Jewels and Stones" [Easy] - Hash Tables on LeetCode_
 <!-- CHALLENGE:END -->
 </p>
 <p align="center">
 <!-- CHALLENGE_LINK:START -->
-[Go solve it →](https://leetcode.com/problems/valid-palindrome/)
+[Go solve it →](https://leetcode.com/problems/jewels-and-stones/)
 <!-- CHALLENGE_LINK:END -->
 
 </p>
