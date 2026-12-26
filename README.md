@@ -41,12 +41,12 @@
 <h2 align="center">🎯 daily coding challenge</h2>
 <p align="center">
 <!-- CHALLENGE:START -->
-🤖 Mission uploaded: _Solve "Reverse String" [Easy] - Strings on LeetCode_
+🤖 Mission uploaded: _Solve "Merge Two Binary Trees" [Easy] - Trees on LeetCode_
 <!-- CHALLENGE:END -->
 </p>
 <p align="center">
 <!-- CHALLENGE_LINK:START -->
-[Go solve it →](https://leetcode.com/problems/reverse-string/)
+[Go solve it →](https://leetcode.com/problems/merge-two-binary-trees/)
 <!-- CHALLENGE_LINK:END -->
 
 </p>
